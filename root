@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wiji & Kinanti - Undangan Pernikahan</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display&family=Poppins&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background: #f7f7f7;
+      text-align: center;
+    }
+    .cover {
+      height: 100vh;
+      background: linear-gradient(rgba(0,0,0,.5),rgba(0,0,0,.5)),
+      url('https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e');
+      background-size: cover;
+      color: white;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+    button {
+      padding: 12px 25px;
+      border: none;
+      background: #c9a24d;
+      color: white;
+      font-size: 16px;
+      border-radius: 25px;
+    }
+    section {
+      padding: 40px 20px;
+      background: white;
+      margin: 15px;
+      border-radius: 15px;
+    }
+    h1, h2 {
+      font-family: 'Playfair Display', serif;
+    }
+  </style>
+</head>
+<body>
+
+<div class="cover" id="cover">
+  <h2>The Wedding of</h2>
+  <h1>Wiji Santosa<br>&<br>Kinanti Ayu Lestari</h1>
+  <p>29 Juni</p>
+  <button onclick="openInvite()">💌 Buka Undangan</button>
+</div>
+
+<div id="content" style="display:none;">
+  <section>
+    <p>بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ</p>
+    <p>Assalamu’alaikum Warahmatullahi Wabarakatuh</p>
+    <p>Dengan memohon rahmat dan ridho Allah SWT, kami bermaksud menyelenggarakan pernikahan:</p>
+  </section>
+
+  <section>
+    <h2>Wiji Santosa</h2>
+    <p>Putra dari Bapak … & Ibu …</p>
+    <h2>Kinanti Ayu Lestari</h2>
+    <p>Putri dari Bapak … & Ibu …</p>
+  </section>
+
+  <section>
+    <h2>📅 Akad & Resepsi</h2>
+    <p>Minggu, 29 Juni</p>
+    <p>📍 Rumah Mempelai Pria</p>
+  </section>
+
+  <section>
+    <p><em>“Dan di antara tanda-tanda kekuasaan-Nya ialah Dia menciptakan pasangan hidup…”</em><br>(QS. Ar-Rum: 21)</p>
+  </section>
+</div>
+
+<script>
+function openInvite() {
+  document.getElementById('cover').style.display = 'none';
+  document.getElementById('content').style.display = 'block';
+}
+</script>
+
+</body>
+</html>
